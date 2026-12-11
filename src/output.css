@@ -13,6 +13,7 @@
     --color-black: #13181A;
     --color-white: #F8F8F8;
     --spacing: 0.25rem;
+    --container-6xl: 72rem;
     --text-base: 1rem;
     --text-base--line-height: calc(1.5 / 1);
     --text-lg: 1.125rem;
@@ -25,6 +26,8 @@
     --text-4xl--line-height: calc(2.5 / 2.25);
     --text-5xl: 3rem;
     --text-5xl--line-height: 1;
+    --text-6xl: 3.75rem;
+    --text-6xl--line-height: 1;
     --font-weight-semibold: 600;
     --font-weight-extrabold: 800;
     --radius-lg: 0.5rem;
@@ -225,20 +228,11 @@
   .h-1 {
     height: var(--spacing);
   }
-  .h-1\/2 {
-    height: calc(1 / 2 * 100%);
-  }
   .h-1\/4 {
     height: calc(1 / 4 * 100%);
   }
   .h-2 {
     height: calc(var(--spacing) * 2);
-  }
-  .h-2\/3 {
-    height: calc(2 / 3 * 100%);
-  }
-  .h-2\/4 {
-    height: calc(2 / 4 * 100%);
   }
   .h-3 {
     height: calc(var(--spacing) * 3);
@@ -273,26 +267,8 @@
   .max-w-100 {
     max-width: calc(var(--spacing) * 100);
   }
-  .max-w-\[200\] {
-    max-width: 200;
-  }
-  .max-w-\[200px\] {
-    max-width: 200px;
-  }
-  .max-w-\[260\] {
-    max-width: 260;
-  }
-  .max-w-\[260px\] {
-    max-width: 260px;
-  }
-  .max-w-\[300\] {
-    max-width: 300;
-  }
   .max-w-\[300px\] {
     max-width: 300px;
-  }
-  .max-w-\[380px\] {
-    max-width: 380px;
   }
   .border-collapse {
     border-collapse: collapse;
